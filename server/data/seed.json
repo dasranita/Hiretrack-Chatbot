@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    { "id": "J1", "title": "Frontend Developer", "location": "Kolkata", "status": "open" },
+    { "id": "J2", "title": "Backend Developer", "location": "Remote", "status": "open" },
+    { "id": "J3", "title": "Data Analyst", "location": "Bengaluru", "status": "closed" }
+  ],
+  "candidates": [
+    { "id": "C1", "name": "Ananya Sen", "email": "ananya.sen@example.com", "jobId": "J1", "stage": "interview", "skills": ["react", "typescript", "css"], "experienceYears": 2, "noticePeriodDays": 15, "expectedCtcLpa": 8, "location": "Kolkata" },
+    { "id": "C2", "name": "Rahul Verma", "email": "rahul.verma@example.com", "jobId": "J2", "stage": "screening", "skills": ["node", "express", "mongodb"], "experienceYears": 4, "noticePeriodDays": 60, "expectedCtcLpa": 14, "location": "Pune" },
+    { "id": "C3", "name": "Priya Nair", "email": "priya.nair@example.com", "jobId": "J2", "stage": "offer", "skills": ["python", "django", "postgresql"], "experienceYears": 3, "noticePeriodDays": 0, "expectedCtcLpa": 11, "location": "Remote" },
+    { "id": "C4", "name": "Arjun Das", "email": "arjun.das@example.com", "jobId": "J1", "stage": "applied", "skills": ["react", "redux", "jest"], "experienceYears": 1, "noticePeriodDays": 30, "expectedCtcLpa": 6, "location": "Kolkata" },
+    { "id": "C5", "name": "Meera Iyer", "email": "meera.iyer@example.com", "jobId": "J3", "stage": "rejected", "skills": ["sql", "excel", "powerbi"], "experienceYears": 5, "noticePeriodDays": 90, "expectedCtcLpa": 16, "location": "Bengaluru" },
+    { "id": "C6", "name": "Kabir Khan", "email": "kabir.khan@example.com", "jobId": "J2", "stage": "interview", "skills": ["node", "typescript", "aws"], "experienceYears": 3, "noticePeriodDays": 45, "expectedCtcLpa": 12, "location": "Remote" },
+    { "id": "C7", "name": "Sneha Ghosh", "email": "sneha.ghosh@example.com", "jobId": "J1", "stage": "screening", "skills": ["vue", "react", "tailwind"], "experienceYears": 2, "noticePeriodDays": 7, "expectedCtcLpa": 7, "location": "Kolkata" }
+  ]
+}

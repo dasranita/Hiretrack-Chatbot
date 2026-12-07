@@ -1,0 +1,19 @@
+{
+  "name": "hiretrack-chatbot-server",
+  "version": "1.0.0",
+  "description": "HireTrack AI chatbot API: answers from live candidate data and uploaded policy documents, cites sources, admits when it does not know.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1"
+  }
+}
